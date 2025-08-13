@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pizza project</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="maincontainer">
+      Header сайту / меню навігації
+      <header>
+        <nav>
+          <div class="logo">pizzashop</div>
+          <ul class="headmenu">
+            <li><a href="#section1" class="smooth-scroll">Home </a></li>
+            <li><a href="#section2" class="smooth-scroll">Pizzas</a></li>
+            <li><a href="#section3" class="smooth-scroll">Drinks</a></li>
+            <li><a href="#section4" class="smooth-scroll">Events</a></li>
+            <li><a href="#section5" class="smooth-scroll">About us</a></li>
+          </ul>
+          <div class="basket">
+            <a href=""> <img src="./IMG/IMG1/Group 4.png" /></a>
+          </div>
+          <button class="login"><span class="logintext">Log in</span></button>
+        </nav>
+      </header>
+      <main>
+        <!-- Перша секція  -->
+        <section id="section1">
+          <div class="firstsection">
+            <div class="fastest">
+              The Fastest<br />
+              Pizzas &nbsp Drinks
+
+              <img class="lightning" src="./IMG/IMG1/Lightning 2.png" />
+            </div>
+            <div class="pizzais">
+              We will deliver juicy pizza for your family in 30 <br />
+              minutes, if the courier is late -
+              <span class="pizzaisfree">pizza is free</span>!
+            </div>
+            <div class="process">
+              <p class="cooking">Cooking process:</p>
+              <img class="hourav-sheikh" src="./IMG/IMG1/shourav-sheikh.png" />
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="toggleSwitch" />
+              <span class="slider"></span>
+              <p class="toorder">Pizza Menu</p>
+              <p class="pizzamenu">Drinks Menu</p>
+            </label>
+            <img class="shourav" src="./IMG/IMG1/shourav.png" />
+            <img class="pizza" src="./IMG/IMG1/pizza .png" />
+            <img class="fries" src="./IMG/IMG1/fries .png" />
+          </div>
+        </section>
+
+        <section id="section2">
+          <div class="secondsection">
+            <div class="menutext">Pizza Menu</div>
+
+            <div id="pizza-list-container" class="firstlinemenu"></div>
+            <div id="pizza-template" class="pizzaitem" style="display: none">
+              <img class="pizzaimg" src="" />
+              <div class="pizzaname"></div>
+              <button class="ingridientschoice">Ingredients</button>
+              <div class="pizzacount">
+                <div class="pizzacountprise"><span>$</span></div>
+                <button class="countbutton">-</button>
+                <span class="pizzaquantity">1</span>
+                <button class="countbutton">+</button>
+              </div>
+              <button class="orderbutton">Add to order</button>
+            </div>
+            <div class="mostpopular">
+              <img src="./IMG/IMG2/Rectangle 13.png" />
+              <div class="mostpopulartext">Most popular pizza</div>
+            </div>
+          </div>
+        </section>
+
+        <section id="section3">
+          <div class="thirdsection">
+            <div class="drinkmenutext">Drinks menu</div>
+            <div id="drinks-list-container" class="drinkmenu"></div>
+            <div id="drink-template" class="drinkitem" style="display: none">
+              <img class="drinkimg" src="" />
+              <div class="drinkname"></div>
+              <div class="drinkcount">
+                <div class="drinkprice"><span>$</span></div>
+                <button class="countbutton">-</button>
+                <span class="drinkquantity">1</span>
+                <button class="countbutton">+</button>
+              </div>
+              <button class="orderbutton">Add to order</button>
+            </div>
+          </div>
+        </section>
+
+        <section id="section4">
+          <div class="fourthsection">
+            <div class="collage">
+              <div class="row1">
+                <div class="colage__img1">
+                  <img
+                    src="./IMG/IMG3/Rectangle 1 1.png"
+                    alt=""
+                    class="collage__img-image"
+                  />
+                  <img
+                    src="./IMG/IMG3/Group 24 1.png"
+                    alt=""
+                    class="collage__img-scale1"
+                  />
+                </div>
+                <div class="colage__img2">
+                  <img
+                    src="./IMG/IMG3/Rectangle 1 2.png"
+                    alt=""
+                    class="collage__img-image"
+                  />
+                  <img
+                    src="./IMG/IMG3/Group 25.png"
+                    alt=""
+                    class="collage__img-scale1"
+                  />
+                </div>
+                <div class="colage__text">
+                  <div class="bigcolage_text">Events</div>
+                  <div class="smallcolage_text">
+                    There are regular events in our pizzeria that will<br />
+                    allow you to eat delicious food for a lower price!
+                  </div>
+                </div>
+              </div>
+
+              <div class="row2">
+                <div class="colage__img3">
+                  <img
+                    src="./IMG/IMG3/Rectangle 2 1.png"
+                    alt=""
+                    class="collage__img-image"
+                  />
+                  <img
+                    src="./IMG/IMG3/Group 20.png"
+                    alt=""
+                    class="collage__img-scale2"
+                  />
+                </div>
+                <div class="colage__img4">
+                  <img
+                    src="./IMG/IMG3/Rectangle 2 2 .png"
+                    alt=""
+                    class="collage__img-image"
+                  />
+                  <img
+                    src="./IMG/IMG3/Group 21.png"
+                    alt=""
+                    class="collage__img-scale2"
+                  />
+                </div>
+              </div>
+
+              <div class="row3">
+                <div class="colage__img5">
+                  <img
+                    src="./IMG/IMG3/Rectangle 3 1.png"
+                    alt=""
+                    class="collage__img-image"
+                  />
+                  <img
+                    src="./IMG/IMG3/Group 21.png"
+                    alt=""
+                    class="collage__img-scale1"
+                  />
+                </div>
+                <div class="colage__img6">
+                  <img
+                    src="./IMG/IMG3/Rectangle 3 2.png"
+                    alt=""
+                    class="collage__img-image"
+                  />
+                  <img
+                    src="./IMG/IMG3/Group 22.png"
+                    alt=""
+                    class="collage__img-scale1"
+                  />
+                </div>
+                <div class="colage__img7">
+                  <img
+                    src="./IMG/IMG3/Rectangle 3 3.png"
+                    alt=""
+                    class="collage__img-image"
+                  />
+                  <img
+                    src="./IMG/IMG3/Group 23.png"
+                    alt=""
+                    class="collage__img-scale1"
+                  />
+                </div>
+              </div>
+            </div>
+            <img class="burito" src="./IMG/IMG3/buritto 1.png" />
+            <img class="cofee" src="./IMG/IMG3/cofee 1.png" />
+            <img class="eggbacon" src="./IMG/IMG3/egg and bacon 1.png" />
+          </div>
+        </section>
+
+        <section id="section5">
+          <div class="fifthsection">
+            <div class="aboutus">
+              <div class="aboutustext">About us</div>
+              <div class="aboutuscontent1">
+                In just a couple of years, we have opened 6 outlets<br />
+                in different cities: Kazan, Chelyabinsk, Ufa, Samara,<br />
+                Izhevsk, and in the future we plan to develop the <br />
+                network in other major cities of Russia.
+              </div>
+              <img class="grouppizza" src="./IMG/IMG4/Group 60.png" />
+              <div class="aboutuscontent2">
+                The kitchen of each point is at least: 400-500<br />
+                sq. m. meters, hundreds of employees, smoothly <br />
+                performing work in order to receive / prepare /<br />
+                form / deliver customer orders on time.
+              </div>
+              <img class="papperoni" src="./IMG/IMG4/pepperoni pizza.png" />
+              <img class="pizza2" src="./IMG/IMG4/pizza 2.png" />
+              <img class="fries2" src="./IMG/IMG4/fries 2.png" />
+              <img class="vector4" src="./IMG/IMG4/Vector 4.png" />
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer>
+        <div class="footermenu">
+          <div class="innerfootermenu">
+            <div class="footerlogo">pizzashop</div>
+            <div class="footercolumn1">
+              <ul>
+                <li><a class="listmenuhead" href="#">Home </a></li>
+                <br />
+                <li><a class="listmenuitem" href="#">To order</a></li>
+                <li><a class="listmenuitem" href="#">About us</a></li>
+                <li><a class="listmenuitem" href="#">Events</a></li>
+                <li><a class="listmenuitem" href="#">Menu</a></li>
+              </ul>
+            </div>
+            <div class="footercolumn2">
+              <ul>
+                <li><a class="listmenuhead" href="#">Events </a></li>
+                <br />
+                <li>
+                  <a class="listmenuitem" href="#">3 Pizza 1 Free Coffee</a>
+                </li>
+                <li>
+                  <a class="listmenuitem" href="#">2 Pizza for 1 Price</a>
+                </li>
+                <li><a class="listmenuitem" href="#">Kitchen Tour</a></li>
+              </ul>
+            </div>
+            <div class="footercolumn3">
+              <ul>
+                <li><a class="listmenuhead" href="#">Menu </a></li>
+                <br />
+                <li><a class="listmenuitem" href="#">Show All</a></li>
+                <li><a class="listmenuitem" href="#">Seaproducts</a></li>
+                <li><a class="listmenuitem" href="#">Vegan</a></li>
+                <li><a class="listmenuitem" href="#">Meat</a></li>
+              </ul>
+            </div>
+            <div class="footercolumn4">
+              <ul>
+                <li><a class="listmenuhead" href="#">About us </a></li>
+                <br />
+                <li><a class="listmenuitem" href="#">Our History</a></li>
+                <li><a class="listmenuitem" href="#">Why We?s</a></li>
+              </ul>
+            </div>
+            <div class="footerphone">+38 (067) 333-55-33</div>
+            <a class="instagram" href="№">
+              <img src="./IMG/IMG5/Group 46.png"
+            /></a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Модальне вікно -->
+    <div id="cartModal" class="modal" style="display: none">
+      <div class="modal-content">
+        <span id="closeCart" class="close">&times;</span>
+        <h2>Your Order</h2>
+        <div id="container"></div>
+        <div class="total">Total: <span id="total"></span> $</div>
+        <button class="remove-btn" onclick="clearCart()">
+          Clear your order
+        </button>
+      </div>
+    </div>
+    
+    <script src="main.js"></script>
+  </body>
+</html>

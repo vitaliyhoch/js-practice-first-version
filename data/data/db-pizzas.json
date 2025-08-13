@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Havai",
+        "price": 3.5,
+        "urlImg": "havai.png",
+        "id": "p0"
+    },
+    {
+        "name": "Peperoni",
+        "price": 3.4,
+        "urlImg": "peperoni.png",
+        "id": "p1"
+    },
+    {
+        "name": "Cheese",
+        "price": 3.2,
+        "urlImg": "4cheese.png",
+        "id": "p2"
+    },
+    {
+        "name": "Margarita",
+        "price": 4.2,
+        "urlImg": "margarita.png",
+        "id": "p3"
+    }
+]
